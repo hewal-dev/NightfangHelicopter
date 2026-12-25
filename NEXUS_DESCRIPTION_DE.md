@@ -186,3 +186,11 @@ Einige Flugwerte gehen auf die Einstellungen des Hubschraubers MD-500 von [b]arr
 [heading][color=#e8892a]Berechtigungen[/color][/heading]
 
 Du darfst diese Mod verändern und in andere Projekte, zum Beispiel Overhauls, aufnehmen, solange [b]Eltern vs Zombies[/b] als ursprünglicher Autor genannt wird.
+
+[line]
+
+[heading][color=#e8892a]Quellcode[/color][/heading]
+
+Der Quellcode der Mod liegt auf GitHub unter der MIT-Lizenz:
+
+[url=https://github.com/hewal-dev/NightfangHelicopter]github.com/hewal-dev/NightfangHelicopter[/url]

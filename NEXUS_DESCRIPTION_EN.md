@@ -186,3 +186,11 @@ Some of the flight values go back to the MD-500 helicopter settings by [b]arramu
 [heading][color=#e8892a]Permissions[/color][/heading]
 
 You may modify this mod and include it in other projects, such as overhauls, as long as [b]Eltern vs Zombies[/b] is credited as the original author of the mod.
+
+[line]
+
+[heading][color=#e8892a]Source code[/color][/heading]
+
+The source code of this mod, including the build script, is available on GitHub under the MIT License:
+
+[url=https://github.com/hewal-dev/NightfangHelicopter]github.com/hewal-dev/NightfangHelicopter[/url]
