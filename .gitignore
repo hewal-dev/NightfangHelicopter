@@ -1,0 +1,42 @@
+# --- Build-Artefakte ---
+*.dll
+*.pdb
+*.mdb
+*.exe
+bin/
+obj/
+
+# Kompilierte Mod-Ausgabe (jederzeit aus dem Quellcode neu baubar)
+dist/
+
+# Release-Archive: gehoeren als GitHub-Release-Asset, nicht ins Repo
+releases/
+archives/
+*.zip
+
+# Kompilierte Unity-Asset-Bundles (Modell, Sound): liegen im Release-Archiv,
+# werden mit Blender/Unity gebaut und nicht versioniert.
+Resources/*.unity3d
+
+# Nexus-/Marketing-Grafiken und Veroeffentlichungsvorbereitung
+media/
+_publish/
+tools/
+
+# Autor-Werkzeuge (Blender/Unity/Sound-Pipelines, Spiel-Testskripte, Protokolle):
+# maschinenabhaengig, nicht portabel - der C#-Quellcode bleibt im Repo.
+_quellen/*
+!_quellen/csharp/
+_quellen/csharp/*.sh
+_quellen/csharp/*.txt
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vs/
+.idea/
+
+# Python
+__pycache__/
+*.pyc

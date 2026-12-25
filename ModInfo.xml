@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="NightfangHelicopter" />
+	<DisplayName value="Nightfang NX-7" />
+	<Description value="Eigenständiger Kampfhubschrauber mit eigenem Modell und Sound, 4x4-Stauraum und allen 4x4-Fahrzeug-Mods." />
+	<Author value="Eltern vs Zombies" />
+	<Version value="1.4.1" />
+	<Website value="https://www.youtube.com/@ElternVSZombies" />
+	<SkipWithAntiCheat value="true" />
+</xml>

@@ -1,0 +1,10 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,KeepLoaded,english,german
+vehicleNightfang,entityclasses,Entity,,,,Nightfang NX-7,Nightfang NX-7
+vehicleNightfangPlaceable,items,Item,,,,Nightfang NX-7,Nightfang NX-7
+vehicleNightfangPlaceableDesc,items,Item,,,,"Twin-turbine combat helicopter with the cargo space of a 4x4. Accepts all 4x4 vehicle mods plus armor.","Kampfhubschrauber mit zwei Turbinen und dem Stauraum eines 4x4. Nimmt alle Fahrzeug-Mods des 4x4 und zusätzlich Panzerung auf."
+vehicleNightfangChassis,items,Item,,,,Nightfang Chassis,Nightfang-Chassis
+vehicleNightfangChassisDesc,items,Item,,,,"Airframe for building the Nightfang NX-7.","Rumpf zum Bau des Nightfang NX-7."
+vehicleNightfangAccessories,items,Item,,,,Nightfang Rotors & Avionics,Nightfang-Rotoren & Avionik
+vehicleNightfangAccessoriesDesc,items,Item,,,,"Rotors, turbines and controls for the Nightfang NX-7.","Rotoren, Turbinen und Steuerung für den Nightfang NX-7."
+ttNightfangLevelOn,ui,Tooltip,,,,"Level flight ON – hold W to fly, altitude is kept","Geradeausflug AN – W halten zum Fliegen, Höhe wird gehalten"
+ttNightfangLevelOff,ui,Tooltip,,,,Level flight OFF,Geradeausflug AUS

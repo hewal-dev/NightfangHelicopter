@@ -1,0 +1,37 @@
+<configs>
+	<append xpath="/items">
+		<item name="vehicleNightfangChassis">
+			<property name="Extends" value="vehicleGyroCopterChassis"/>
+			<property name="CustomIcon" value="vehicleNightfangChassis"/>
+			<property name="EconomicValue" value="25000"/>
+			<property name="TraderStageTemplate" value="vehicleTier5"/>
+			<property name="UnlockedBy" value="craftingVehicles"/>
+		</item>
+
+		<item name="vehicleNightfangAccessories">
+			<property name="Extends" value="vehicleGyroCopterAccessories"/>
+			<property name="CustomIcon" value="vehicleNightfangAccessories"/>
+			<property name="EconomicValue" value="25000"/>
+			<property name="TraderStageTemplate" value="vehicleTier5"/>
+			<property name="UnlockedBy" value="craftingVehicles"/>
+		</item>
+
+		<item name="vehicleNightfangPlaceable">
+			<property name="Extends" value="vehicleGyrocopterPlaceable"/>
+			<property name="CustomIcon" value="vehicleNightfangPlaceable"/>
+			<property name="Tags" value="T4,vehicle,varmor,vengine,vfuel,vlight,vplow,vseat,vstorage,canHaveCosmetic"/>
+			<property name="Meshfile" value="#@modfolder:Resources/nightfang.unity3d?NightfangPlaceable"/>
+			<property name="EconomicValue" value="85000"/>
+			<property name="TraderStageTemplate" value="vehicleTier5"/>
+			<property class="Action1">
+				<property name="Vehicle" value="vehicleNightfang"/>
+				<property name="VehicleSize" value="5.2, 3.5, 11.0"/>
+			</property>
+			<effect_group name="vehicleNightfangPlaceable" tiered="false">
+				<passive_effect name="ModSlots" operation="base_set" value="5"/>
+				<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+				<passive_effect name="DegradationMax" operation="base_set" value="5000"/>
+			</effect_group>
+		</item>
+	</append>
+</configs>

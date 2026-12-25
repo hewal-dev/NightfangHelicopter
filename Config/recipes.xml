@@ -1,0 +1,33 @@
+<configs>
+	<append xpath="/recipes">
+		<recipe name="vehicleNightfangAccessories" count="1" craft_time="150" craft_area="workbench" tags="perkGreaseMonkey,learnable,workbenchCrafting">
+			<ingredient name="resourceMechanicalParts" count="24"/>
+			<ingredient name="resourceMetalPipe" count="24"/>
+			<ingredient name="resourceElectricParts" count="24"/>
+			<ingredient name="resourceHeadlight" count="2"/>
+			<ingredient name="resourceSpring" count="6"/>
+			<effect_group>
+				<passive_effect name="CraftingIngredientCount" operation="perc_add" level="0,4" value=".5,.5" tags="resourceMechanicalParts,resourceMetalPipe,resourceElectricParts,resourceSpring"/>
+			</effect_group>
+		</recipe>
+
+		<recipe name="vehicleNightfangChassis" count="1" craft_time="300" craft_area="workbench" tags="perkGreaseMonkey,learnable,workbenchCrafting">
+			<ingredient name="resourceForgedSteel" count="150"/>
+			<ingredient name="resourceMechanicalParts" count="50"/>
+			<ingredient name="resourceDuctTape" count="30"/>
+			<ingredient name="resourceLeather" count="40"/>
+			<ingredient name="resourceElectricParts" count="25"/>
+			<effect_group>
+				<passive_effect name="CraftingIngredientCount" operation="perc_add" level="0,4" value=".5,.5" tags="resourceForgedSteel,resourceMechanicalParts,resourceDuctTape,resourceLeather,resourceElectricParts"/>
+			</effect_group>
+		</recipe>
+
+		<recipe name="vehicleNightfangPlaceable" count="1" craft_time="300" craft_area="workbench" tags="workbenchCrafting">
+			<ingredient name="vehicleWheels" count="3"/>
+			<ingredient name="vehicleNightfangChassis" count="1"/>
+			<ingredient name="vehicleNightfangAccessories" count="1"/>
+			<ingredient name="smallEngine" count="2"/>
+			<ingredient name="carBattery" count="1"/>
+		</recipe>
+	</append>
+</configs>

@@ -1,0 +1,45 @@
+<configs>
+	<append xpath="/Sounds">
+		<SoundDataNode name="nightfang_start">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+			<Noise ID="2" noise="15" time="3" muffled_when_crouched="0.5"/>
+			<AudioClip ClipName="#@modfolder:Resources/nightfangsounds.unity3d?nightfang_start"/>
+			<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+
+		<SoundDataNode name="nightfang_shutoff">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+			<Noise ID="2" noise="11" time="3" muffled_when_crouched="0.5"/>
+			<AudioClip ClipName="#@modfolder:Resources/nightfangsounds.unity3d?nightfang_shutoff"/>
+			<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+
+		<SoundDataNode name="nightfang_sputter">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+			<Noise ID="2" noise="11" time="3" muffled_when_crouched="0.5"/>
+			<AudioClip ClipName="#@modfolder:Resources/nightfangsounds.unity3d?nightfang_sputter"/>
+			<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+
+		<SoundDataNode name="nightfang_idle_lp">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+			<Noise ID="3" noise="30" time="3" muffled_when_crouched="0.65" heat_map_strength="0.05" heat_map_time="60"/>
+			<AudioClip ClipName="#@modfolder:Resources/nightfangsounds.unity3d?nightfang_idle_lp" Loop="true"/>
+			<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+
+		<SoundDataNode name="nightfang_med_lp">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+			<Noise ID="3" noise="38" time="3" muffled_when_crouched="0.65" heat_map_strength="0.06" heat_map_time="60"/>
+			<AudioClip ClipName="#@modfolder:Resources/nightfangsounds.unity3d?nightfang_med_lp" Loop="true"/>
+			<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+
+		<SoundDataNode name="nightfang_horn">
+			<AudioSource name="@:Sounds/Prefabs/AudioSource_SmallHorn.prefab"/>
+			<Noise ID="4" noise="60" time="3" heat_map_strength="0.2" heat_map_time="90"/>
+			<AudioClip ClipName="#@modfolder:Resources/nightfangsounds.unity3d?nightfang_horn"/>
+			<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="1"/> <NoiseScale value="1"/> <MaxVoices value="3"/> <MaxEntities value="6"/> <MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+	</append>
+</configs>

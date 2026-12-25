@@ -1,0 +1,12 @@
+<configs>
+	<append xpath="/nav_object_classes">
+		<nav_object_class name="nightfang" extends="gyrocopter">
+			<compass_settings>
+				<property name="sprite_name" value="ui_game_symbol_nightfang"/>
+			</compass_settings>
+			<onscreen_settings>
+				<property name="sprite_name" value="ui_game_symbol_nightfang"/>
+			</onscreen_settings>
+		</nav_object_class>
+	</append>
+</configs>
